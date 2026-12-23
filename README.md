@@ -15,4 +15,4 @@ Proyek akhir mata kuliah Sistem Operasi.
 - `Progress-1` : Proposal final project
 - `Progress-2` : Menghubungkan node
 - `Progress-3` : Membuat cluster dan Storage
-- `Progress-4` : (menyusul)
+- `Progress-4` : Pengujian Failover dan Migration
